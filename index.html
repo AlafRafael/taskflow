@@ -5,6 +5,11 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <link rel="stylesheet" href="./css/style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap"
+        rel="stylesheet">
     <title>TaskFlow | Gerenciador De Tarefas</title>
 </head>
 
@@ -35,7 +40,45 @@
                 <button> +Nova tarefa</button>
             </header>
 
-            <main>
+            <main class="main-content">
+
+                <section class="dashboard">
+                    <div class="card">
+                        <h3>Total</h3>
+                        <p>0</p>
+                    </div>
+                    <div class="card">
+                        <h3>Pendentes</h3>
+                        <p>0</p>
+                    </div>
+                    <div class="card">
+                        <h3>Concluídas</h3>
+                        <p>0</p>
+                    </div>
+                </section>
+
+                <section class="tasks-section">
+                    <h2>Minhas Tarefas</h2>
+
+                    <div class="tasks-filters">
+                        <button>Todas</button>
+                        <button>Pendentes</button>
+                        <button>Concluídas</button>
+
+                    </div>
+
+                    <div class="tasks-list">
+                        <article class="task-card">
+                            <h3>Estudar JavaScript</h3>
+                            <p>Revisar funções, arrays e objetos.</p>
+                            <span class="task-priority">Alta</span>
+                            <span class="task-status">Pendente</span>
+                            <button class="edit-btn">Editar</button>
+                            <button class="delete-btn">Excluir</button>
+                        </article>
+
+                    </div>
+                </section>
 
             </main>
         </div>
